@@ -1,0 +1,10 @@
+# Python
+__pycache__/
+*.pyc
+.pytest_cache/
+.venv/
+venv/
+
+# Evaluation: run outputs
+evaluation/results/bench_quick.json
+evaluation/results/run_all_timings.json
