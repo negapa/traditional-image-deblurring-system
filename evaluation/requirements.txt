@@ -1,0 +1,8 @@
+# Versions used to produce the committed results (Python 3.14.6, Windows 11).
+# The core needs only numpy + opencv + pillow. pytest is for tests.
+numpy==2.5.2
+opencv-python==4.14.0.94
+pillow==12.3.0
+pytest==9.2.0
+# optional: enables the skimage dataset (DATASET protocol of the plan) and the SSIM cross-check test
+# scikit-image
