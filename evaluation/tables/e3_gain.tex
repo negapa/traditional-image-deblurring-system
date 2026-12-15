@@ -1,0 +1,7 @@
+\begin{table}[t]\centering\footnotesize
+\caption{Measured noise gain: RMS of $\hat x(y_{\rm noisy})-\hat x(y_{\rm clean})$ divided by the input noise RMS (0.01), test images, parameters from E1.}\label{tab:gain}
+\begin{adjustbox}{max width=\linewidth}\begin{tabular}{lrrrrr}\toprule Blur & Inverse (no thresh.) & Inverse & Wiener & Tikhonov (Lap.) & Richardson-Lucy \\\midrule
+motion $L=15,\theta=0^\circ$ & 124.35 & 0.59 & 2.33 & 0.31 & 1.80 \\
+Gaussian $\sigma=2$ & 23910346.12 & 1.14 & 1.40 & 1.23 & 1.49 \\
+defocus $r=4$ & 1651.09 & 0.45 & 1.60 & 0.64 & 1.41 \\
+\bottomrule\end{tabular}\end{adjustbox}\end{table}

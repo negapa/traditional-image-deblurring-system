@@ -1,0 +1,9 @@
+\begin{table}[t]\centering\footnotesize
+\caption{Tuned (on TUNE images) vs.\ oracle (best single parameter chosen on the TEST mean) PSNR, medium blur, noise 0.01. The oracle is an upper bound, not a result.}\label{tab:oracle}
+\begin{adjustbox}{max width=\linewidth}\begin{tabular}{lrrrrrrrr}\toprule
+Blur & \multicolumn{2}{c}{Inverse} & \multicolumn{2}{c}{Wiener} & \multicolumn{2}{c}{Tikhonov (Lap.)} & \multicolumn{2}{c}{Richardson-Lucy} \\
+ & tuned & oracle & tuned & oracle & tuned & oracle & tuned & oracle \\\midrule
+motion $L=15,\theta=0^\circ$ & 24.86 & 24.86 & 25.56 & 25.56 & 25.02 & 25.02 & 26.08 & 26.11 \\
+Gaussian $\sigma=2$ & 25.81 & 26.08 & 27.28 & 27.28 & 27.40 & 27.40 & 27.03 & 27.03 \\
+defocus $r=4$ & 25.49 & 25.49 & 26.28 & 26.28 & 26.49 & 26.49 & 26.41 & 26.41 \\
+\bottomrule\end{tabular}\end{adjustbox}\end{table}

@@ -1,0 +1,11 @@
+\begin{table}[t]\centering\footnotesize
+\caption{Desktop (measured on the i7-1165G7). Median ms per frame (frames per second), float32, 1 OpenCV thread, optimal DFT size; 11th Gen Intel(R) Core(TM) i7-1165G7 @ 2.80GHz; OpenCV 4.14.0, NumPy 2.5.2. $\ge$10\,FPS is marked $^{\dagger}$, $\ge$30\,FPS $^{\ddagger}$.}\label{tab:benchdesk}
+\begin{adjustbox}{max width=\linewidth}\begin{tabular}{lrrrr}\toprule
+Method & 320x240 & 640x480 & 1280x720 & 640x480 colour \\\midrule
+Inverse & 5.0 (201.7)$^{\ddagger}$ & 30.9 (32.4)$^{\ddagger}$ & 89.0 (11.2)$^{\dagger}$ & 101.0 (9.9) \\
+Wiener & 3.7 (267.9)$^{\ddagger}$ & 29.1 (34.4)$^{\ddagger}$ & 79.1 (12.6)$^{\dagger}$ & 95.1 (10.5)$^{\dagger}$ \\
+Tikhonov (Lap.) & 4.0 (248.8)$^{\ddagger}$ & 34.5 (29.0)$^{\dagger}$ & 78.7 (12.7)$^{\dagger}$ & 88.3 (11.3)$^{\dagger}$ \\
+RL 10 it. & 50.2 (19.9)$^{\dagger}$ & 433.3 (2.3) & 1268.6 (0.8) & 1461.8 (0.7) \\
+RL 30 it. & 166.1 (6.0) & 1167.5 (0.9) & 4213.4 (0.2) & 4706.0 (0.2) \\
+RL 100 it. & 547.1 (1.8) & 4184.6 (0.2) & 12515.3 (0.1) & 13613.7 (0.1) \\
+\bottomrule\end{tabular}\end{adjustbox}\end{table}

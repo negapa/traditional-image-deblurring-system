@@ -1,0 +1,11 @@
+\begin{table}[t]\centering\footnotesize
+\caption{Desktop, $640\times480$ gray: effect of data type, OpenCV threads and DFT padding (median ms per frame), and peak memory increase in MB (tracemalloc peak of NumPy allocations (excludes OpenCV-internal buffers)).}\label{tab:benchvar}
+\begin{adjustbox}{max width=\linewidth}\begin{tabular}{lrrrrrr}\toprule
+Method & float32, 1 thr. & float64 & 4 threads & exact size & MB f32 & MB f64 \\\midrule
+Inverse & 30.9 & 45.4 & 25.9 & 52.5 & 12.5 & 24.7 \\
+Wiener & 29.1 & 30.8 & 24.2 & 46.9 & 10.8 & 21.7 \\
+Tikhonov (Lap.) & 34.5 & 32.6 & 26.2 & 51.7 & 10.8 & 21.7 \\
+RL 10 it. & 433.3 & 554.7 & 371.4 & 830.8 & 16.2 & 32.4 \\
+RL 30 it. & 1167.5 & 1627.1 & 1350.1 & 2430.2 & 16.2 & 32.4 \\
+RL 100 it. & 4184.6 & 5525.3 & 4117.8 & 8008.5 & 16.2 & 32.4 \\
+\bottomrule\end{tabular}\end{adjustbox}\end{table}

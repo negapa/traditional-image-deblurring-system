@@ -1,0 +1,17 @@
+\begin{table}[t]\centering\footnotesize
+\caption{E1: SSIM (mean$\pm$std), same protocol as Table~\ref{tab:e1}.}\label{tab:e1ssim}
+\begin{adjustbox}{max width=\linewidth}\begin{tabular}{llrrrrr}\toprule
+Blur & $\sigma_n$ & Blurred input & Inverse & Wiener & Tikhonov (Lap.) & Richardson-Lucy \\\midrule
+motion $L=15,\theta=0^\circ$ & 0 & 0.775$\pm$0.136 & 0.768$\pm$0.102 & 0.857$\pm$0.064 & 0.775$\pm$0.127 & \textbf{0.861$\pm$0.060} \\
+motion $L=15,\theta=0^\circ$ & 0.01 & 0.730$\pm$0.110 & 0.755$\pm$0.094 & 0.681$\pm$0.043 & \textbf{0.772$\pm$0.126} & 0.741$\pm$0.030 \\
+motion $L=15,\theta=0^\circ$ & 0.03 & 0.529$\pm$0.038 & 0.671$\pm$0.055 & 0.499$\pm$0.080 & \textbf{0.753$\pm$0.115} & 0.532$\pm$0.065 \\
+\midrule
+Gaussian $\sigma=2$ & 0 & 0.807$\pm$0.128 & 0.772$\pm$0.071 & \textbf{0.902$\pm$0.063} & 0.895$\pm$0.064 & 0.885$\pm$0.069 \\
+Gaussian $\sigma=2$ & 0.01 & 0.761$\pm$0.104 & 0.730$\pm$0.042 & 0.794$\pm$0.041 & \textbf{0.808$\pm$0.049} & 0.780$\pm$0.037 \\
+Gaussian $\sigma=2$ & 0.03 & 0.552$\pm$0.041 & 0.697$\pm$0.054 & 0.633$\pm$0.043 & \textbf{0.763$\pm$0.068} & 0.558$\pm$0.065 \\
+\midrule
+defocus $r=4$ & 0 & 0.774$\pm$0.149 & 0.741$\pm$0.103 & 0.845$\pm$0.091 & 0.824$\pm$0.107 & \textbf{0.850$\pm$0.083} \\
+defocus $r=4$ & 0.01 & 0.728$\pm$0.124 & 0.735$\pm$0.099 & 0.744$\pm$0.042 & \textbf{0.806$\pm$0.097} & 0.763$\pm$0.053 \\
+defocus $r=4$ & 0.03 & 0.524$\pm$0.049 & 0.691$\pm$0.076 & 0.615$\pm$0.035 & \textbf{0.749$\pm$0.081} & 0.550$\pm$0.051 \\
+
+\bottomrule\end{tabular}\end{adjustbox}\end{table}

@@ -1,0 +1,16 @@
+\begin{table}[t]\centering\footnotesize
+\caption{Boundary handling: PSNR (dB) on the full frame / on the standard crop (kernel radius removed), noise 0.01, E1-tuned parameters.}\label{tab:boundary}
+\begin{adjustbox}{max width=\linewidth}\begin{tabular}{llrrrr}\toprule Blur & Boundary & Inverse & Wiener & Tikhonov (Lap.) & Richardson-Lucy \\\midrule
+motion $L=15,\theta=0^\circ$ & circular & 24.56 / 24.76 & 23.48 / 25.04 & 24.04 / 24.61 & 23.46 / 25.44 \\
+motion $L=15,\theta=0^\circ$ & reflect & 24.77 / 24.86 & 25.09 / 25.56 & 24.60 / 25.01 & 25.39 / 26.08 \\
+motion $L=15,\theta=0^\circ$ & taper & 24.92 / 25.15 & 25.65 / 25.91 & 24.86 / 25.29 & 25.93 / 26.21 \\
+\midrule
+Gaussian $\sigma=2$ & circular & 23.71 / 25.22 & 24.16 / 27.13 & 24.22 / 27.11 & 24.20 / 26.90 \\
+Gaussian $\sigma=2$ & reflect & 25.33 / 25.81 & 27.19 / 27.28 & 27.20 / 27.40 & 26.98 / 27.03 \\
+Gaussian $\sigma=2$ & taper & 26.31 / 26.86 & 26.75 / 27.27 & 26.82 / 27.39 & 26.46 / 27.02 \\
+\midrule
+defocus $r=4$ & circular & 24.53 / 25.24 & 23.21 / 25.23 & 24.59 / 25.83 & 22.66 / 25.44 \\
+defocus $r=4$ & reflect & 25.29 / 25.49 & 25.31 / 26.28 & 25.90 / 26.49 & 25.52 / 26.41 \\
+defocus $r=4$ & taper & 25.26 / 25.87 & 26.01 / 26.51 & 26.02 / 26.67 & 25.93 / 26.53 \\
+
+\bottomrule\end{tabular}\end{adjustbox}\end{table}

@@ -1,0 +1,11 @@
+\begin{table}[t]\centering\footnotesize
+\caption{Per-image check of the Wiener versus Tikhonov (Laplacian) comparison: PSNR difference Tikhonov minus Wiener (dB, mean over seeds) for each test image, tuned parameters. Positive = Tikhonov better. With four images this is a sign check, not a significance test.}\label{tab:consist}
+\begin{adjustbox}{max width=\linewidth}\begin{tabular}{llrrrrrr}\toprule
+Blur & $\sigma_n$ & test\_a & test\_b & test\_c & test\_d & mean & images better \\\midrule
+motion $L=15,\theta=0^\circ$ & 0.01 & +0.37 & +1.23 & -1.57 & -2.20 & -0.54 & 2/4 \\
+motion $L=15,\theta=0^\circ$ & 0.03 & +3.51 & +3.88 & +0.63 & -0.57 & +1.86 & 3/4 \\
+Gaussian $\sigma=2$ & 0.01 & +0.30 & +0.36 & -0.12 & -0.05 & +0.12 & 2/4 \\
+Gaussian $\sigma=2$ & 0.03 & +2.03 & +2.51 & -0.02 & -0.36 & +1.04 & 2/4 \\
+defocus $r=4$ & 0.01 & +0.96 & +1.31 & -0.81 & -0.60 & +0.22 & 2/4 \\
+defocus $r=4$ & 0.03 & +2.41 & +3.15 & +0.80 & +0.14 & +1.62 & 4/4 \\
+\bottomrule\end{tabular}\end{adjustbox}\end{table}

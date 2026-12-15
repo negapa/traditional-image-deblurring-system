@@ -1,0 +1,12 @@
+\begin{table}[t]\centering\footnotesize
+\caption{Ringing at a step edge (motion $L=15$, row-averaged over 128 rows, parameters tuned in E1). Over/undershoot: largest deviation beyond 3\,px of the edge, in \% of the edge contrast; ringing RMS likewise.}\label{tab:ringing}
+\begin{adjustbox}{max width=\linewidth}\begin{tabular}{llrrr}\toprule Noise & Method & Overshoot \% & Undershoot \% & Ringing RMS \% \\\midrule
+0 & Inverse & 10.0 & 10.0 & 6.4 \\
+0 & Wiener & 4.1 & 7.6 & 4.0 \\
+0 & Tikhonov (Lap.) & 5.6 & 5.6 & 3.2 \\
+0 & Richardson-Lucy & 6.2 & 5.3 & 3.2 \\
+0.01 & Inverse & 10.0 & 9.8 & 6.4 \\
+0.01 & Wiener & 3.8 & 7.5 & 4.0 \\
+0.01 & Tikhonov (Lap.) & 5.7 & 5.4 & 3.2 \\
+0.01 & Richardson-Lucy & 5.7 & 4.9 & 3.2 \\
+\bottomrule\end{tabular}\end{adjustbox}\end{table}

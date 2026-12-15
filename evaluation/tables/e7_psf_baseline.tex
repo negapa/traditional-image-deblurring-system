@@ -1,0 +1,7 @@
+\begin{table}[t]\centering\footnotesize
+\caption{E7 automatic PSF baseline (grid search + normalised sparsity, Wiener with fixed $K$=0.01, noise 0.01). Parameter errors are relative (size) or in degrees (angle); PSNR in dB (mean over test images $\times$ seeds).}\label{tab:e7}
+\begin{adjustbox}{max width=\linewidth}\begin{tabular}{lrrrrrr}\toprule Blur & size err \% & angle err $^\circ$ & blurred & true PSF & estimated & wrong PSF \\\midrule
+defocus $r=4$ & 81.2 & -- & 24.84 & 25.33 & 18.75 & 22.69 \\
+Gaussian $\sigma=2$ & 59.4 & -- & 25.58 & 27.27 & 24.00 & 26.25 \\
+motion $L=15,\theta=45^\circ$ & 103.3 & 53.8 & 23.42 & 23.64 & 12.66 & 19.13 \\
+\bottomrule\end{tabular}\end{adjustbox}\end{table}

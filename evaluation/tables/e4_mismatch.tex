@@ -1,0 +1,15 @@
+\begin{table}[t]\centering\footnotesize
+\caption{PSNR drop (dB) relative to the correctly specified PSF, noise 0.01. Fixed = parameters tuned for the correct PSF (E1); retuned = oracle best parameter for the wrong PSF. Larger = worse.}\label{tab:mismatch}
+\begin{adjustbox}{max width=\linewidth}\begin{tabular}{lrrrrrrrr}\toprule
+Mis-specification & \multicolumn{2}{c}{Inverse} & \multicolumn{2}{c}{Wiener} & \multicolumn{2}{c}{Tikhonov (Lap.)} & \multicolumn{2}{c}{Richardson-Lucy} \\
+ & fixed & retuned & fixed & retuned & fixed & retuned & fixed & retuned \\\midrule
+length +10\% & 0.55 & 0.72 & 0.41 & 0.33 & 0.51 & 0.51 & 0.61 & 0.55 \\
+length +30\% & 1.77 & 2.23 & 2.76 & 2.21 & 2.77 & 2.77 & 2.87 & 1.65 \\
+angle +5$^\circ$ & 0.51 & 0.66 & 0.50 & 0.45 & 0.07 & 0.07 & 0.79 & 0.74 \\
+angle +10$^\circ$ & 0.98 & 1.52 & 2.45 & 1.98 & 0.23 & 0.23 & 2.22 & 1.38 \\
+length +30\%, angle +10$^\circ$ & 2.22 & 2.37 & 4.43 & 3.62 & 2.69 & 2.69 & 4.09 & 1.79 \\
+Gaussian $\sigma$ +30\% & 2.15 & 1.83 & 1.02 & 1.02 & 2.09 & 1.32 & 1.58 & 0.84 \\
+Gaussian $\sigma$ $-$30\% & 0.03 & -0.25 & 1.39 & 1.39 & 0.68 & 0.62 & 0.88 & 0.57 \\
+defocus $r$ +30\% & 1.57 & 1.71 & 1.90 & 1.40 & 2.73 & 1.22 & 2.22 & 1.15 \\
+defocus $r$ $-$30\% & -0.11 & -0.39 & 2.16 & 1.75 & 0.78 & 0.70 & 1.69 & 1.06 \\
+\bottomrule\end{tabular}\end{adjustbox}\end{table}
